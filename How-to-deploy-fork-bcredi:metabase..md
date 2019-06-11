@@ -11,7 +11,7 @@ MB_DB_PASS   =   $DBPASS
 MB_DB_HOST   =   $DBHOST
 ```
 
-2.in the project folder, run:
+2. At the project folder, run:
 - `docker build -t metabase .`
 3. After that, run the command:
 - `docker run -d -p 80:3000 metabase`
