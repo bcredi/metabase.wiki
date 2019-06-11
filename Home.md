@@ -1,1 +1,1 @@
-Welcome to the metabase wiki!
+Welcome to the bcredi metabase wiki!
